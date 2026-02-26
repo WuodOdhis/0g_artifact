@@ -68,6 +68,12 @@ This runs:
 hardhat run scripts/deploy.js --network zg_testnet
 ```
 
+## Deployment Details
+
+- Network: 0G Testnet
+- Contract Address: `0x3603D76407906cE658D6f7151716D6d636738bc9`
+- Transaction: `0x368a9c44a5054223286fd36fbcc47db11c0d3ccc1df8dc3a70e6f71e11671608`
+
 ## Call `registerArtifact`
 
 Use Hardhat console on `zg_testnet`:
