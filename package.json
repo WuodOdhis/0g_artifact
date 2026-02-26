@@ -1,0 +1,17 @@
+{
+  "name": "0g-ai-artifact-anchor",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Minimal Hardhat project for anchoring AI artifact metadata and 0G Storage hash commitments",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "deploy": "hardhat run scripts/deploy.js --network zg_testnet"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-ethers": "^3.0.8",
+    "dotenv": "^16.4.5",
+    "ethers": "^6.13.4",
+    "hardhat": "^2.22.15"
+  }
+}
